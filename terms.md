@@ -1,0 +1,1 @@
+Power Panels Uploader is a private tool used by the owner of the Power Panels channel to publish their own videos to their own TikTok account. It is not offered to the public. The tool is provided as is, without warranty. Use of TikTok through this tool is also subject to TikTok's Terms of Service. Contact: [your contact email]. Last updated: December 26, 2026.
